@@ -1,0 +1,464 @@
+[
+  {
+    "name": "StreetForm Oversized T-Shirt",
+    "image": "https://placehold.co/800x600/png?text=StreetForm%2BOversized%2BT-Shirt%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=StreetForm%2BOversized%2BT-Shirt%2BView%2B1",
+      "https://placehold.co/800x600/png?text=StreetForm%2BOversized%2BT-Shirt%2BView%2B2",
+      "https://placehold.co/800x600/png?text=StreetForm%2BOversized%2BT-Shirt%2BView%2B3"
+    ],
+    "rating": 4.2,
+    "ratingsAverage": 4.2,
+    "description": "A relaxed oversized T-shirt designed for casual styling and everyday comfort. Its simple shape can be worn on its own or layered with jackets and hoodies, making it a versatile choice for relaxed streetwear looks.",
+    "price": 26500,
+    "category": "Fashion"
+  },
+  {
+    "name": "AeroRun Sports Shorts",
+    "image": "https://placehold.co/800x600/png?text=AeroRun%2BSports%2BShorts%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=AeroRun%2BSports%2BShorts%2BView%2B1",
+      "https://placehold.co/800x600/png?text=AeroRun%2BSports%2BShorts%2BView%2B2",
+      "https://placehold.co/800x600/png?text=AeroRun%2BSports%2BShorts%2BView%2B3"
+    ],
+    "rating": 4.4,
+    "ratingsAverage": 4.4,
+    "description": "Breathable sports shorts designed for running, gym sessions, training, and active daily use. The lightweight construction allows easy movement while the simple design makes them practical for both workouts and relaxed outdoor activities.",
+    "price": 23500,
+    "category": "Fashion"
+  },
+  {
+    "name": "VelvetTouch Crossbody Bag",
+    "image": "https://placehold.co/800x600/png?text=VelvetTouch%2BCrossbody%2BBag%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=VelvetTouch%2BCrossbody%2BBag%2BView%2B1",
+      "https://placehold.co/800x600/png?text=VelvetTouch%2BCrossbody%2BBag%2BView%2B2",
+      "https://placehold.co/800x600/png?text=VelvetTouch%2BCrossbody%2BBag%2BView%2B3"
+    ],
+    "rating": 4.6,
+    "ratingsAverage": 4.6,
+    "description": "A compact crossbody bag that balances everyday practicality with a polished appearance. Its organized interior provides room for essential items while the adjustable strap makes it comfortable to carry during shopping, travel, work, or casual outings.",
+    "price": 51000,
+    "category": "Fashion"
+  },
+  {
+    "name": "OakNest Study Desk",
+    "image": "https://placehold.co/800x600/png?text=OakNest%2BStudy%2BDesk%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=OakNest%2BStudy%2BDesk%2BView%2B1",
+      "https://placehold.co/800x600/png?text=OakNest%2BStudy%2BDesk%2BView%2B2",
+      "https://placehold.co/800x600/png?text=OakNest%2BStudy%2BDesk%2BView%2B3"
+    ],
+    "rating": 4.6,
+    "ratingsAverage": 4.6,
+    "description": "A sturdy study and work desk designed to provide a comfortable surface for laptops, books, monitors, and everyday office accessories. Its clean structure fits naturally into bedrooms, home offices, student spaces, and compact professional work areas.",
+    "price": 145000,
+    "category": "Home & Office"
+  },
+  {
+    "name": "CloudRest Memory Foam Pillow",
+    "image": "https://placehold.co/800x600/png?text=CloudRest%2BMemory%2BFoam%2BPillow%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=CloudRest%2BMemory%2BFoam%2BPillow%2BView%2B1",
+      "https://placehold.co/800x600/png?text=CloudRest%2BMemory%2BFoam%2BPillow%2BView%2B2",
+      "https://placehold.co/800x600/png?text=CloudRest%2BMemory%2BFoam%2BPillow%2BView%2B3"
+    ],
+    "rating": 4.5,
+    "ratingsAverage": 4.5,
+    "description": "A supportive memory foam pillow designed to provide a comfortable sleeping surface with balanced softness and structure. Its adaptable shape makes it suitable for people seeking better support during rest while remaining comfortable for everyday use.",
+    "price": 32000,
+    "category": "Home & Office"
+  },
+  {
+    "name": "WarmGlow Table Lamp",
+    "image": "https://placehold.co/800x600/png?text=WarmGlow%2BTable%2BLamp%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=WarmGlow%2BTable%2BLamp%2BView%2B1",
+      "https://placehold.co/800x600/png?text=WarmGlow%2BTable%2BLamp%2BView%2B2",
+      "https://placehold.co/800x600/png?text=WarmGlow%2BTable%2BLamp%2BView%2B3"
+    ],
+    "rating": 4.4,
+    "ratingsAverage": 4.4,
+    "description": "A compact table lamp designed to provide warm, practical lighting for desks, bedside tables, reading corners, and study spaces. Its simple appearance blends easily with modern interiors while providing useful illumination for focused activities.",
+    "price": 28500,
+    "category": "Home & Office"
+  },
+  {
+    "name": "StoneCraft Ceramic Vase",
+    "image": "https://placehold.co/800x600/png?text=StoneCraft%2BCeramic%2BVase%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=StoneCraft%2BCeramic%2BVase%2BView%2B1",
+      "https://placehold.co/800x600/png?text=StoneCraft%2BCeramic%2BVase%2BView%2B2",
+      "https://placehold.co/800x600/png?text=StoneCraft%2BCeramic%2BVase%2BView%2B3"
+    ],
+    "rating": 4.3,
+    "ratingsAverage": 4.3,
+    "description": "A decorative ceramic vase created to add a clean, artistic touch to shelves, tables, entryways, and living spaces. Its understated finish works well with fresh flowers, dried arrangements, or as a standalone decorative piece.",
+    "price": 18500,
+    "category": "Home & Office"
+  },
+  {
+    "name": "FreshBreeze Air Purifier",
+    "image": "https://placehold.co/800x600/png?text=FreshBreeze%2BAir%2BPurifier%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=FreshBreeze%2BAir%2BPurifier%2BView%2B1",
+      "https://placehold.co/800x600/png?text=FreshBreeze%2BAir%2BPurifier%2BView%2B2",
+      "https://placehold.co/800x600/png?text=FreshBreeze%2BAir%2BPurifier%2BView%2B3"
+    ],
+    "rating": 4.5,
+    "ratingsAverage": 4.5,
+    "description": "A compact air purifier designed for bedrooms, offices, and other indoor environments where cleaner-feeling air is desirable. Its space-conscious design allows it to fit easily into everyday living areas without dominating the room.",
+    "price": 127000,
+    "category": "Home & Office"
+  },
+  {
+    "name": "SoftWeave Throw Blanket",
+    "image": "https://placehold.co/800x600/png?text=SoftWeave%2BThrow%2BBlanket%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=SoftWeave%2BThrow%2BBlanket%2BView%2B1",
+      "https://placehold.co/800x600/png?text=SoftWeave%2BThrow%2BBlanket%2BView%2B2",
+      "https://placehold.co/800x600/png?text=SoftWeave%2BThrow%2BBlanket%2BView%2B3"
+    ],
+    "rating": 4.7,
+    "ratingsAverage": 4.7,
+    "description": "A soft throw blanket designed to provide extra warmth and comfort while adding a cozy visual layer to sofas, beds, and lounge chairs. Its versatile design makes it suitable for quiet evenings, reading sessions, movie nights, and relaxed weekends.",
+    "price": 39000,
+    "category": "Home & Office"
+  },
+  {
+    "name": "CleanLine Office Chair",
+    "image": "https://placehold.co/800x600/png?text=CleanLine%2BOffice%2BChair%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=CleanLine%2BOffice%2BChair%2BView%2B1",
+      "https://placehold.co/800x600/png?text=CleanLine%2BOffice%2BChair%2BView%2B2",
+      "https://placehold.co/800x600/png?text=CleanLine%2BOffice%2BChair%2BView%2B3"
+    ],
+    "rating": 4.6,
+    "ratingsAverage": 4.6,
+    "description": "An ergonomic office chair designed to support long desk sessions with a comfortable backrest, supportive seat, and adjustable positioning. It is well suited to home offices, study areas, coding workstations, and professional desks.",
+    "price": 168000,
+    "category": "Home & Office"
+  },
+  {
+    "name": "GlassGuard Storage Jars",
+    "image": "https://placehold.co/800x600/png?text=GlassGuard%2BStorage%2BJars%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=GlassGuard%2BStorage%2BJars%2BView%2B1",
+      "https://placehold.co/800x600/png?text=GlassGuard%2BStorage%2BJars%2BView%2B2",
+      "https://placehold.co/800x600/png?text=GlassGuard%2BStorage%2BJars%2BView%2B3"
+    ],
+    "rating": 4.2,
+    "ratingsAverage": 4.2,
+    "description": "A practical set of storage jars designed to keep kitchen ingredients, snacks, spices, and dry goods organized. The clear design makes contents easy to identify while the clean shape helps maintain a neat and orderly kitchen space.",
+    "price": 22500,
+    "category": "Home & Office"
+  },
+  {
+    "name": "PureWood Serving Tray",
+    "image": "https://placehold.co/800x600/png?text=PureWood%2BServing%2BTray%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=PureWood%2BServing%2BTray%2BView%2B1",
+      "https://placehold.co/800x600/png?text=PureWood%2BServing%2BTray%2BView%2B2",
+      "https://placehold.co/800x600/png?text=PureWood%2BServing%2BTray%2BView%2B3"
+    ],
+    "rating": 4.4,
+    "ratingsAverage": 4.4,
+    "description": "A handcrafted-style serving tray designed for presenting drinks, snacks, breakfast items, and small meals. Its practical shape also makes it useful for organizing decorative items or carrying essentials between rooms.",
+    "price": 31500,
+    "category": "Home & Office"
+  },
+  {
+    "name": "CalmSpace Reed Diffuser",
+    "image": "https://placehold.co/800x600/png?text=CalmSpace%2BReed%2BDiffuser%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=CalmSpace%2BReed%2BDiffuser%2BView%2B1",
+      "https://placehold.co/800x600/png?text=CalmSpace%2BReed%2BDiffuser%2BView%2B2",
+      "https://placehold.co/800x600/png?text=CalmSpace%2BReed%2BDiffuser%2BView%2B3"
+    ],
+    "rating": 4.5,
+    "ratingsAverage": 4.5,
+    "description": "A stylish reed diffuser designed to introduce a subtle fragrance into bedrooms, offices, living areas, and other personal spaces. Its simple bottle design works as both a fragrance accessory and a small decorative element.",
+    "price": 19500,
+    "category": "Home & Office"
+  },
+  {
+    "name": "GlowMint Facial Cleanser",
+    "image": "https://placehold.co/800x600/png?text=GlowMint%2BFacial%2BCleanser%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=GlowMint%2BFacial%2BCleanser%2BView%2B1",
+      "https://placehold.co/800x600/png?text=GlowMint%2BFacial%2BCleanser%2BView%2B2",
+      "https://placehold.co/800x600/png?text=GlowMint%2BFacial%2BCleanser%2BView%2B3"
+    ],
+    "rating": 4.5,
+    "ratingsAverage": 4.5,
+    "description": "A gentle facial cleanser designed to remove everyday dirt, excess oil, and surface impurities without leaving the skin feeling unnecessarily stripped. Its refreshing formula makes it suitable for morning and evening routines as part of a consistent personal-care regimen.",
+    "price": 18500,
+    "category": "Beauty"
+  },
+  {
+    "name": "PureBloom Body Lotion",
+    "image": "https://placehold.co/800x600/png?text=PureBloom%2BBody%2BLotion%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=PureBloom%2BBody%2BLotion%2BView%2B1",
+      "https://placehold.co/800x600/png?text=PureBloom%2BBody%2BLotion%2BView%2B2",
+      "https://placehold.co/800x600/png?text=PureBloom%2BBody%2BLotion%2BView%2B3"
+    ],
+    "rating": 4.6,
+    "ratingsAverage": 4.6,
+    "description": "A moisturizing body lotion designed to help keep skin feeling smooth, soft, and comfortable throughout the day. Its lightweight texture makes it practical for everyday use after bathing or whenever the skin needs additional moisture.",
+    "price": 21500,
+    "category": "Beauty"
+  },
+  {
+    "name": "SilkShine Hair Serum",
+    "image": "https://placehold.co/800x600/png?text=SilkShine%2BHair%2BSerum%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=SilkShine%2BHair%2BSerum%2BView%2B1",
+      "https://placehold.co/800x600/png?text=SilkShine%2BHair%2BSerum%2BView%2B2",
+      "https://placehold.co/800x600/png?text=SilkShine%2BHair%2BSerum%2BView%2B3"
+    ],
+    "rating": 4.4,
+    "ratingsAverage": 4.4,
+    "description": "A lightweight hair serum designed to improve the feel and appearance of dry-looking hair while adding a smooth finishing touch. It is useful for everyday styling, reducing the look of frizz, and giving hair a more polished appearance.",
+    "price": 24000,
+    "category": "Beauty"
+  },
+  {
+    "name": "VelvetMatte Lip Color",
+    "image": "https://placehold.co/800x600/png?text=VelvetMatte%2BLip%2BColor%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=VelvetMatte%2BLip%2BColor%2BView%2B1",
+      "https://placehold.co/800x600/png?text=VelvetMatte%2BLip%2BColor%2BView%2B2",
+      "https://placehold.co/800x600/png?text=VelvetMatte%2BLip%2BColor%2BView%2B3"
+    ],
+    "rating": 4.3,
+    "ratingsAverage": 4.3,
+    "description": "A long-wearing lip color with a smooth matte finish designed for everyday makeup looks and special occasions. Its easy-to-style shade works well with both understated daytime makeup and more defined evening looks.",
+    "price": 16500,
+    "category": "Beauty"
+  },
+  {
+    "name": "LumaGlow Face Moisturizer",
+    "image": "https://placehold.co/800x600/png?text=LumaGlow%2BFace%2BMoisturizer%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=LumaGlow%2BFace%2BMoisturizer%2BView%2B1",
+      "https://placehold.co/800x600/png?text=LumaGlow%2BFace%2BMoisturizer%2BView%2B2",
+      "https://placehold.co/800x600/png?text=LumaGlow%2BFace%2BMoisturizer%2BView%2B3"
+    ],
+    "rating": 4.7,
+    "ratingsAverage": 4.7,
+    "description": "A daily facial moisturizer designed to support a comfortable, hydrated skin feel without creating a heavy finish. It fits naturally into morning and evening routines and works well as a simple base before additional skincare or makeup.",
+    "price": 27500,
+    "category": "Beauty"
+  },
+  {
+    "name": "FreshAura Body Mist",
+    "image": "https://placehold.co/800x600/png?text=FreshAura%2BBody%2BMist%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=FreshAura%2BBody%2BMist%2BView%2B1",
+      "https://placehold.co/800x600/png?text=FreshAura%2BBody%2BMist%2BView%2B2",
+      "https://placehold.co/800x600/png?text=FreshAura%2BBody%2BMist%2BView%2B3"
+    ],
+    "rating": 4.2,
+    "ratingsAverage": 4.2,
+    "description": "A light body mist created for refreshing everyday use with a pleasant fragrance that can be reapplied throughout the day. Its convenient bottle makes it easy to carry in a handbag or travel pouch for quick refreshes.",
+    "price": 15500,
+    "category": "Beauty"
+  },
+  {
+    "name": "NailNest Care Kit",
+    "image": "https://placehold.co/800x600/png?text=NailNest%2BCare%2BKit%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=NailNest%2BCare%2BKit%2BView%2B1",
+      "https://placehold.co/800x600/png?text=NailNest%2BCare%2BKit%2BView%2B2",
+      "https://placehold.co/800x600/png?text=NailNest%2BCare%2BKit%2BView%2B3"
+    ],
+    "rating": 4.5,
+    "ratingsAverage": 4.5,
+    "description": "A practical nail-care kit containing essential tools for maintaining neat and well-groomed nails at home. The compact collection is useful for routine personal care and convenient enough to store in a small drawer or travel bag.",
+    "price": 21000,
+    "category": "Beauty"
+  },
+  {
+    "name": "SoftTouch Makeup Brush Set",
+    "image": "https://placehold.co/800x600/png?text=SoftTouch%2BMakeup%2BBrush%2BSet%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=SoftTouch%2BMakeup%2BBrush%2BSet%2BView%2B1",
+      "https://placehold.co/800x600/png?text=SoftTouch%2BMakeup%2BBrush%2BSet%2BView%2B2",
+      "https://placehold.co/800x600/png?text=SoftTouch%2BMakeup%2BBrush%2BSet%2BView%2B3"
+    ],
+    "rating": 4.6,
+    "ratingsAverage": 4.6,
+    "description": "A versatile makeup brush collection designed to support everyday application of foundation, powder, blush, eyeshadow, and other cosmetics. The variety of brush shapes helps provide more control when creating simple daily looks or more detailed makeup styles.",
+    "price": 33500,
+    "category": "Beauty"
+  },
+  {
+    "name": "RadiantSkin Night Cream",
+    "image": "https://placehold.co/800x600/png?text=RadiantSkin%2BNight%2BCream%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=RadiantSkin%2BNight%2BCream%2BView%2B1",
+      "https://placehold.co/800x600/png?text=RadiantSkin%2BNight%2BCream%2BView%2B2",
+      "https://placehold.co/800x600/png?text=RadiantSkin%2BNight%2BCream%2BView%2B3"
+    ],
+    "rating": 4.5,
+    "ratingsAverage": 4.5,
+    "description": "A rich nighttime cream designed to provide a comfortable moisturizing layer as part of an evening skincare routine. Its creamy texture makes it suitable for people who prefer a more nourishing feel before bedtime.",
+    "price": 30500,
+    "category": "Beauty"
+  },
+  {
+    "name": "BalanceCare Hand Cream",
+    "image": "https://placehold.co/800x600/png?text=BalanceCare%2BHand%2BCream%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=BalanceCare%2BHand%2BCream%2BView%2B1",
+      "https://placehold.co/800x600/png?text=BalanceCare%2BHand%2BCream%2BView%2B2",
+      "https://placehold.co/800x600/png?text=BalanceCare%2BHand%2BCream%2BView%2B3"
+    ],
+    "rating": 4.3,
+    "ratingsAverage": 4.3,
+    "description": "A compact hand cream designed to keep hands feeling smooth and comfortable during dry weather, frequent washing, or long workdays. Its small size makes it convenient to keep at a desk, in a handbag, or beside a bedside table.",
+    "price": 12500,
+    "category": "Beauty"
+  },
+  {
+    "name": "PeakMotion Yoga Mat",
+    "image": "https://placehold.co/800x600/png?text=PeakMotion%2BYoga%2BMat%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=PeakMotion%2BYoga%2BMat%2BView%2B1",
+      "https://placehold.co/800x600/png?text=PeakMotion%2BYoga%2BMat%2BView%2B2",
+      "https://placehold.co/800x600/png?text=PeakMotion%2BYoga%2BMat%2BView%2B3"
+    ],
+    "rating": 4.7,
+    "ratingsAverage": 4.7,
+    "description": "A supportive exercise mat designed for yoga, stretching, mobility work, and home workouts. Its comfortable surface provides a practical base for movement while the rollable design makes it easy to store and carry.",
+    "price": 28500,
+    "category": "Sports"
+  },
+  {
+    "name": "SwiftRun Hydration Bottle",
+    "image": "https://placehold.co/800x600/png?text=SwiftRun%2BHydration%2BBottle%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=SwiftRun%2BHydration%2BBottle%2BView%2B1",
+      "https://placehold.co/800x600/png?text=SwiftRun%2BHydration%2BBottle%2BView%2B2",
+      "https://placehold.co/800x600/png?text=SwiftRun%2BHydration%2BBottle%2BView%2B3"
+    ],
+    "rating": 4.4,
+    "ratingsAverage": 4.4,
+    "description": "A reusable sports bottle designed to make hydration convenient during workouts, running, commuting, and outdoor activities. Its practical size and easy-carry design make it useful for keeping water close during active days.",
+    "price": 18500,
+    "category": "Sports"
+  },
+  {
+    "name": "IronCore Adjustable Dumbbells",
+    "image": "https://placehold.co/800x600/png?text=IronCore%2BAdjustable%2BDumbbells%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=IronCore%2BAdjustable%2BDumbbells%2BView%2B1",
+      "https://placehold.co/800x600/png?text=IronCore%2BAdjustable%2BDumbbells%2BView%2B2",
+      "https://placehold.co/800x600/png?text=IronCore%2BAdjustable%2BDumbbells%2BView%2B3"
+    ],
+    "rating": 4.6,
+    "ratingsAverage": 4.6,
+    "description": "Adjustable dumbbells designed to provide a flexible strength-training solution without requiring a large collection of separate weights. They are suitable for home workouts, progressive resistance training, and users who want a more organized exercise space.",
+    "price": 165000,
+    "category": "Sports"
+  },
+  {
+    "name": "TrailGrip Hiking Shoes",
+    "image": "https://placehold.co/800x600/png?text=TrailGrip%2BHiking%2BShoes%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=TrailGrip%2BHiking%2BShoes%2BView%2B1",
+      "https://placehold.co/800x600/png?text=TrailGrip%2BHiking%2BShoes%2BView%2B2",
+      "https://placehold.co/800x600/png?text=TrailGrip%2BHiking%2BShoes%2BView%2B3"
+    ],
+    "rating": 4.5,
+    "ratingsAverage": 4.5,
+    "description": "Durable hiking shoes designed for outdoor walks, trails, and weekend adventures where stability and comfort matter. Their practical construction helps provide a dependable base for movement across varied outdoor surfaces.",
+    "price": 109000,
+    "category": "Sports"
+  },
+  {
+    "name": "CourtPro Basketball",
+    "image": "https://placehold.co/800x600/png?text=CourtPro%2BBasketball%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=CourtPro%2BBasketball%2BView%2B1",
+      "https://placehold.co/800x600/png?text=CourtPro%2BBasketball%2BView%2B2",
+      "https://placehold.co/800x600/png?text=CourtPro%2BBasketball%2BView%2B3"
+    ],
+    "rating": 4.3,
+    "ratingsAverage": 4.3,
+    "description": "A durable basketball designed for practice, casual games, and regular recreational use. Its grippy surface provides a comfortable feel in the hands while the classic construction makes it suitable for indoor or outdoor play depending on the playing surface.",
+    "price": 25500,
+    "category": "Sports"
+  },
+  {
+    "name": "CycleFlow Helmet",
+    "image": "https://placehold.co/800x600/png?text=CycleFlow%2BHelmet%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=CycleFlow%2BHelmet%2BView%2B1",
+      "https://placehold.co/800x600/png?text=CycleFlow%2BHelmet%2BView%2B2",
+      "https://placehold.co/800x600/png?text=CycleFlow%2BHelmet%2BView%2B3"
+    ],
+    "rating": 4.6,
+    "ratingsAverage": 4.6,
+    "description": "A lightweight cycling helmet designed to provide a comfortable fit for commuting, recreational riding, and everyday cycling. Its practical ventilation and adjustable fit help make longer rides more comfortable.",
+    "price": 49000,
+    "category": "Sports"
+  },
+  {
+    "name": "ActiveBand Resistance Set",
+    "image": "https://placehold.co/800x600/png?text=ActiveBand%2BResistance%2BSet%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=ActiveBand%2BResistance%2BSet%2BView%2B1",
+      "https://placehold.co/800x600/png?text=ActiveBand%2BResistance%2BSet%2BView%2B2",
+      "https://placehold.co/800x600/png?text=ActiveBand%2BResistance%2BSet%2BView%2B3"
+    ],
+    "rating": 4.5,
+    "ratingsAverage": 4.5,
+    "description": "A compact resistance-band set designed for mobility exercises, strength training, warm-ups, and home workouts. Different resistance levels allow users to gradually increase difficulty while keeping the equipment easy to store.",
+    "price": 22000,
+    "category": "Sports"
+  },
+  {
+    "name": "MoveFree Gym Bag",
+    "image": "https://placehold.co/800x600/png?text=MoveFree%2BGym%2BBag%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=MoveFree%2BGym%2BBag%2BView%2B1",
+      "https://placehold.co/800x600/png?text=MoveFree%2BGym%2BBag%2BView%2B2",
+      "https://placehold.co/800x600/png?text=MoveFree%2BGym%2BBag%2BView%2B3"
+    ],
+    "rating": 4.4,
+    "ratingsAverage": 4.4,
+    "description": "A roomy gym bag designed to carry workout clothing, shoes, towels, bottles, and everyday training essentials. Its organized storage makes it useful not only for the gym but also for short trips and active weekends.",
+    "price": 38000,
+    "category": "Sports"
+  },
+  {
+    "name": "ProStretch Foam Roller",
+    "image": "https://placehold.co/800x600/png?text=ProStretch%2BFoam%2BRoller%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=ProStretch%2BFoam%2BRoller%2BView%2B1",
+      "https://placehold.co/800x600/png?text=ProStretch%2BFoam%2BRoller%2BView%2B2",
+      "https://placehold.co/800x600/png?text=ProStretch%2BFoam%2BRoller%2BView%2B3"
+    ],
+    "rating": 4.2,
+    "ratingsAverage": 4.2,
+    "description": "A firm foam roller designed to support warm-up, stretching, mobility routines, and post-workout recovery. Its compact cylindrical shape makes it easy to use at home, in a studio, or alongside a broader fitness routine.",
+    "price": 26000,
+    "category": "Sports"
+  },
+  {
+    "name": "Enduro Fitness Gloves",
+    "image": "https://placehold.co/800x600/png?text=Enduro%2BFitness%2BGloves%2BMain",
+    "images": [
+      "https://placehold.co/800x600/png?text=Enduro%2BFitness%2BGloves%2BView%2B1",
+      "https://placehold.co/800x600/png?text=Enduro%2BFitness%2BGloves%2BView%2B2",
+      "https://placehold.co/800x600/png?text=Enduro%2BFitness%2BGloves%2BView%2B3"
+    ],
+    "rating": 4.3,
+    "ratingsAverage": 4.3,
+    "description": "Training gloves designed to provide a more secure grip during strength workouts and gym sessions. Their practical construction helps make repeated lifting exercises more comfortable while allowing flexible hand movement.",
+    "price": 19500,
+    "category": "Sports"
+  }
+]

@@ -1,0 +1,236 @@
+[
+  {
+    "name": "AeroFlex Wireless Headphones",
+    "image": "img/wireless.jpg",
+    "images": ["img/wireless.jpg", "img/wireless.jpg", "img/wireless.jpg"],
+    "rating": 4.6,
+    "ratingsAverage": 4.6,
+    "description": "Designed for long listening sessions, these wireless headphones combine comfortable cushioned earcups with clear stereo sound and dependable Bluetooth connectivity. The lightweight frame folds easily for travel while the battery is designed to support everyday commuting, studying, gaming, and entertainment.",
+    "price": 48900,
+    "category": "Electronics"
+  },
+  {
+    "name": "NovaBook 14 Laptop",
+    "image": "img/NovaBook 14 Laptop.jpg",
+    "images": [
+      "img/NovaBook 14 Laptop.jpg",
+      "img/NovaBook 14 Laptop.jpg",
+      "img/NovaBook 14 Laptop.jpg"
+    ],
+    "rating": 4.7,
+    "ratingsAverage": 4.7,
+    "description": "A compact everyday laptop built for work, study, browsing, and light creative tasks. Its slim chassis, responsive keyboard, generous storage, and bright display make it a practical choice for students and professionals who need dependable performance without carrying a bulky machine.",
+    "price": 485000,
+    "category": "Electronics"
+  },
+  {
+    "name": "PulseFit Smartwatch",
+    "image": "img/PulseFit Smartwatch.jpg",
+    "images": [
+      "img/PulseFit Smartwatch.jpg",
+      "img/PulseFit Smartwatch.jpg",
+      "img/PulseFit Smartwatch.jpg"
+    ],
+    "rating": 4.4,
+    "ratingsAverage": 4.4,
+    "description": "A modern smartwatch that keeps everyday activity information close at hand with fitness tracking, notifications, step counting, and useful time-management features. Its comfortable strap and clean display make it suitable for workouts, office use, travel, and casual daily wear.",
+    "price": 76000,
+    "category": "Electronics"
+  },
+  {
+    "name": "VoltEdge Power Bank 20000mAh",
+    "image": "img/VoltEdge Power Bank 20000mAh.jpg",
+    "images": [
+      "img/VoltEdge Power Bank 20000mAh.jpg",
+      "img/VoltEdge Power Bank 20000mAh.jpg",
+      "img/VoltEdge Power Bank 20000mAh.jpg"
+    ],
+    "rating": 4.5,
+    "ratingsAverage": 4.5,
+    "description": "A high-capacity portable power bank made for people who depend on their phones and other devices throughout the day. It provides convenient backup power during travel, school, work, and outdoor activities while remaining compact enough to carry in a backpack.",
+    "price": 36500,
+    "category": "Electronics"
+  },
+  {
+    "name": "PixelView 27 Monitor",
+    "image": "img/PixelView 27 Monitor.jpg",
+    "images": [
+      "img/PixelView 27 Monitor.jpg",
+      "img/PixelView 27 Monitor.jpg",
+      "img/PixelView 27 Monitor.jpg"
+    ],
+    "rating": 4.7,
+    "ratingsAverage": 4.7,
+    "description": "A spacious 27-inch display designed for productivity, media consumption, and creative work. The sharp picture, comfortable viewing size, and flexible connectivity make it useful for office desks, home workstations, and multi-screen setups.",
+    "price": 215000,
+    "category": "Electronics"
+  },
+  {
+    "name": "KeyPro Mechanical Keyboard",
+    "image": "img/KeyPro Mechanical Keyboard.jpg",
+    "images": [
+      "img/KeyPro Mechanical Keyboard.jpg",
+      "img/KeyPro Mechanical Keyboard.jpg",
+      "img/KeyPro Mechanical Keyboard.jpg"
+    ],
+    "rating": 4.3,
+    "ratingsAverage": 4.3,
+    "description": "A responsive mechanical keyboard created for fast typing, coding, gaming, and everyday computer use. Its sturdy construction and tactile key feel provide satisfying feedback while the compact layout helps keep your desk organized.",
+    "price": 68000,
+    "category": "Electronics"
+  },
+  {
+    "name": "ClearWave Bluetooth Speaker",
+    "image": "img/ClearWave Bluetooth Speaker.jpg",
+    "images": [
+      "img/ClearWave Bluetooth Speaker.jpg",
+      "img/ClearWave Bluetooth Speaker.jpg",
+      "img/ClearWave Bluetooth Speaker.jpg"
+    ],
+    "rating": 4.5,
+    "ratingsAverage": 4.5,
+    "description": "A portable wireless speaker designed to deliver rich room-filling sound from a compact body. It is easy to carry between rooms or take outdoors and is suitable for music, podcasts, small gatherings, and relaxed weekend listening.",
+    "price": 54000,
+    "category": "Electronics"
+  },
+  {
+    "name": "OrbitPro Wireless Mouse",
+    "image": "img/OrbitPro Wireless Mouse.jpg",
+    "images": [
+      "img/OrbitPro Wireless Mouse.jpg",
+      "img/OrbitPro Wireless Mouse.jpg",
+      "img/OrbitPro Wireless Mouse.jpg"
+    ],
+    "rating": 4.2,
+    "ratingsAverage": 4.2,
+    "description": "A comfortable wireless mouse designed for precise navigation and long working sessions. Its ergonomic shape, smooth tracking, and dependable wireless connection make it a useful companion for laptops, desktops, coding, office work, and browsing.",
+    "price": 27500,
+    "category": "Electronics"
+  },
+  {
+    "name": "ChargeHub USB-C Dock",
+    "image": "img/ChargeHub USB-C Dock.jpg",
+    "images": [
+      "img/ChargeHub USB-C Dock.jpg",
+      "img/ChargeHub USB-C Dock.jpg",
+      "img/ChargeHub USB-C Dock.jpg"
+    ],
+    "rating": 4.4,
+    "ratingsAverage": 4.4,
+    "description": "A practical USB-C docking station that expands a compatible laptop with additional ports for displays, storage devices, accessories, and other peripherals. It is ideal for turning a portable laptop into a more complete home or office workstation.",
+    "price": 61500,
+    "category": "Electronics"
+  },
+  {
+    "name": "SafeView Indoor Security Camera",
+    "image": "img/SafeView Indoor Security Camera.jpg",
+    "images": [
+      "img/SafeView Indoor Security Camera.jpg",
+      "img/SafeView Indoor Security Camera.jpg",
+      "img/SafeView Indoor Security Camera.jpg"
+    ],
+    "rating": 4.5,
+    "ratingsAverage": 4.5,
+    "description": "A compact indoor security camera designed to help monitor rooms, entrances, offices, and other important spaces. Its convenient form factor and connected features make it useful for checking on homes, work areas, pets, or belongings while away.",
+    "price": 59500,
+    "category": "Electronics"
+  },
+  {
+    "name": "UrbanTrail Leather Backpack",
+    "image": "img/UrbanEase Chino Trousers.jpg",
+    "images": [
+      "img/UrbanEase Chino Trousers.jpg",
+      "img/UrbanEase Chino Trousers.jpg",
+      "img/UrbanEase Chino Trousers.jpg"
+    ],
+    "rating": 4.6,
+    "ratingsAverage": 4.6,
+    "description": "A durable everyday backpack with a refined appearance suitable for commuting, school, work, and short trips. Its organized compartments provide room for personal items and electronics while the structured design helps the bag retain a neat shape throughout the day.",
+    "price": 82000,
+    "category": "Fashion"
+  },
+  {
+    "name": "ClassicCraft Leather Wallet",
+    "image": "img/ClassicCraft Leather Wallet.jpg",
+    "images": [
+      "img/ClassicCraft Leather Wallet.jpg",
+      "img/ClassicCraft Leather Wallet.jpg",
+      "img/ClassicCraft Leather Wallet.jpg"
+    ],
+    "rating": 4.5,
+    "ratingsAverage": 4.5,
+    "description": "A slim leather wallet designed to organize cards, identification, and cash without adding unnecessary bulk. Its timeless appearance works well for everyday use and makes it an easy accessory to pair with both casual and formal outfits.",
+    "price": 29500,
+    "category": "Fashion"
+  },
+  {
+    "name": "FlexCore Running Sneakers",
+    "image": "img/FlexCore Running Sneakers.jpg",
+    "images": [
+      "img/FlexCore Running Sneakers.jpg",
+      "img/FlexCore Running Sneakers.jpg",
+      "img/FlexCore Running Sneakers.jpg"
+    ],
+    "rating": 4.7,
+    "ratingsAverage": 4.7,
+    "description": "Lightweight running sneakers built to provide a comfortable balance of cushioning, stability, and flexibility during everyday movement. They work well for walking, gym sessions, casual running, and active lifestyles where comfort is important.",
+    "price": 97500,
+    "category": "Fashion"
+  },
+  {
+    "name": "LunaSoft Cotton Hoodie",
+    "image": "img/LunaSoft Cotton Hoodie.jpg",
+    "images": [
+      "img/LunaSoft Cotton Hoodie.jpg",
+      "img/LunaSoft Cotton Hoodie.jpg",
+      "img/LunaSoft Cotton Hoodie.jpg"
+    ],
+    "rating": 4.5,
+    "ratingsAverage": 4.5,
+    "description": "A soft cotton-blend hoodie made for relaxed everyday wear in cool weather and comfortable indoor settings. The simple silhouette pairs easily with jeans, joggers, and casual trousers while providing warmth without feeling overly heavy.",
+    "price": 42000,
+    "category": "Fashion"
+  },
+  {
+    "name": "NorthPeak Denim Jacket",
+    "image": "img/NorthPeak Denim Jacket.jpg",
+    "images": [
+      "img/NorthPeak Denim Jacket.jpg",
+      "img/NorthPeak Denim Jacket.jpg",
+      "img/NorthPeak Denim Jacket.jpg"
+    ],
+    "rating": 4.4,
+    "ratingsAverage": 4.4,
+    "description": "A versatile denim jacket with a classic silhouette that works across casual outfits and changing seasons. Its durable construction provides a dependable outer layer while the timeless denim finish makes it easy to style with different colors and textures.",
+    "price": 68500,
+    "category": "Fashion"
+  },
+  {
+    "name": "UrbanEase Chino Trousers",
+    "image": "img/UrbanTrail Leather Backpack.jpg",
+    "images": [
+      "img/UrbanTrail Leather Backpack.jpg",
+      "img/UrbanTrail Leather Backpack.jpg",
+      "img/UrbanTrail Leather Backpack.jpg"
+    ],
+    "rating": 4.3,
+    "ratingsAverage": 4.3,
+    "description": "Comfortable chino trousers designed to sit neatly between casual and smart-casual dressing. Their clean shape makes them suitable for office environments, social outings, travel days, and everyday wear.",
+    "price": 45500,
+    "category": "Fashion"
+  },
+  {
+    "name": "SilkLine Evening Dress",
+    "image": "img/SilkLine Evening Dress.jpg",
+    "images": [
+      "img/SilkLine Evening Dress.jpg",
+      "img/SilkLine Evening Dress.jpg",
+      "img/SilkLine Evening Dress.jpg"
+    ],
+    "rating": 4.8,
+    "ratingsAverage": 4.8,
+    "description": "An elegant evening dress created for celebrations, formal dinners, parties, and special occasions. The flowing silhouette and refined finish provide a polished appearance while remaining comfortable enough for extended events.",
+    "price": 118000,
+    "category": "Fashion"
+  }
+]
