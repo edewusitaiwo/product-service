@@ -2,6 +2,8 @@ import mongoose from 'mongoose';
 import dns from 'dns';
 import dotenv from 'dotenv';
 
+dotenv.config();
+
 dns.setServers(['8.8.8.8', '8.8.4.4']);
 
 const connectDB = async () => {
