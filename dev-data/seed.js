@@ -11,37 +11,25 @@ const importsData = async () => {
   try {
     await connectDB();
 
-    await Product.deleteMany();
-
     const uploadedProducts = [];
 
     for (const product of products) {
-      const mainImage = await cloudinary.uploader.upload(
-        path.join('dev-data', product.image),
-        {
-          folder: 'products',
-        },
-      );
-
       const galleryImages = [];
 
       for (const image of product.images) {
-        const result = await cloudinary.uploader.upload(
-          path.join('dev-data', image),
-          {
-            folder: 'products',
-          },
-        );
+        const result = await cloudinary.uploader.upload(image, {
+          folder: 'products',
+        });
 
         galleryImages.push(result.secure_url);
       }
 
       uploadedProducts.push({
         ...product,
-        image: mainImage.secure_url,
         images: galleryImages,
       });
     }
+
     await Product.create(uploadedProducts);
 
     console.log('Products successfully loaded into database');
