@@ -64,14 +64,13 @@ export const getProducts = catchAsync(async (req, res, next) => {
   let products = await features.query.lean();
 
   // Safely fallback to an empty array if getAllReviews fails
-  const reviews = (await getAllReviews()) || [];
+  const reviews = await getAllReviews();
 
   let productsWithReviews = products.map((product) => {
     const productId = product._id.toString();
 
     const productReviews = reviews.filter(
-      (review) =>
-        review && review.product && review.product.toString() === productId,
+      (review) => review.product.toString() === productId,
     );
 
     const ratingsQuantity = productReviews.length;
