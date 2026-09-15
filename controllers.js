@@ -69,7 +69,8 @@ export const getProducts = catchAsync(async (req, res, next) => {
     const productId = product._id.toString();
 
     const productReviews = reviews.filter(
-      (review) => review.product.toString() === productId,
+      (review) =>
+        reviews && reviews.product && review.product.toString() === productId,
     );
 
     const ratingsQuantity = productReviews.length;
