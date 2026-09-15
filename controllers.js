@@ -69,7 +69,7 @@ export const getProducts = catchAsync(async (req, res, next) => {
   let productsWithReviews = products.map((product) => {
     const productId = product._id.toString();
 
-    const productReviews = reviews.filter(
+    const productReviews = reviews?.filter(
       (review) => review.product.toString() === productId,
     );
 
