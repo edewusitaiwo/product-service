@@ -66,52 +66,45 @@ export const getProducts = catchAsync(async (req, res, next) => {
   // Safely fallback to an empty array if getAllReviews fails
   const reviews = (await getAllReviews()) || [];
 
-  let productsWithReviews = products
-    .map((product) => {
-      const productId = product._id.toString();
+  let productsWithReviews = products.map((product) => {
+    const productId = product._id.toString();
 
-      // Fixed: changed 'reviews.product' to 'review.product'
-      const productReviews = reviews.filter(
-        (review) =>
-          review && review.product && review.product.toString() === productId,
-      );
+    const productReviews = reviews.filter(
+      (review) =>
+        review && review.product && review.product.toString() === productId,
+    );
 
-      if (productReviews.length === 0) return null;
+    const ratingsQuantity = productReviews.length;
 
-      const ratingsQuantity = productReviews.length;
+    const averageRating =
+      ratingsQuantity > 0
+        ? productReviews.reduce((sum, review) => sum + review.rating, 0) /
+          ratingsQuantity
+        : 0;
 
-      const averageRating =
-        ratingsQuantity > 0
-          ? productReviews.reduce((sum, review) => sum + review.rating, 0) /
-            ratingsQuantity
-          : 0;
-
-      return {
-        ...product,
-        reviews: productReviews,
-        ratingsQuantity,
-        averageRating: Number(averageRating.toFixed(1)),
-      };
-    })
-    .filter(Boolean);
+    return {
+      ...product,
+      reviews: productReviews,
+      ratingsQuantity,
+      averageRating: Number(averageRating.toFixed(1)),
+    };
+  });
 
   // Sort by average rating
   if (req.query.sort === 'averageRating') {
     productsWithReviews.sort((a, b) => a.averageRating - b.averageRating);
   }
-
   if (req.query.sort === '-averageRating') {
     productsWithReviews.sort((a, b) => b.averageRating - a.averageRating);
   }
   if (req.query.sort === 'ratingsQuantity') {
     productsWithReviews.sort((a, b) => a.ratingsQuantity - b.ratingsQuantity);
   }
-
   if (req.query.sort === '-ratingsQuantity') {
     productsWithReviews.sort((a, b) => b.ratingsQuantity - a.ratingsQuantity);
   }
 
-  // Pagination AFTER averageRating sorting
+  // Pagination AFTER sorting
   const totalProducts = productsWithReviews.length;
   const totalPages = Math.ceil(totalProducts / limit);
 
