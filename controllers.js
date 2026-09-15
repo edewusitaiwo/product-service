@@ -65,29 +65,33 @@ export const getProducts = catchAsync(async (req, res, next) => {
 
   const reviews = await getAllReviews();
 
-  let productsWithReviews = products.map((product) => {
-    const productId = product._id.toString();
+  let productsWithReviews = products
+    .map((product) => {
+      const productId = product._id.toString();
 
-    const productReviews = reviews.filter(
-      (review) =>
-        reviews && reviews.product && review.product.toString() === productId,
-    );
+      const productReviews = reviews.filter(
+        (review) =>
+          reviews && reviews.product && review.product.toString() === productId,
+      );
 
-    const ratingsQuantity = productReviews.length;
+      if (productReviews.length === 0) return null;
 
-    const averageRating =
-      ratingsQuantity > 0
-        ? productReviews.reduce((sum, review) => sum + review.rating, 0) /
-          ratingsQuantity
-        : 0;
+      const ratingsQuantity = productReviews.length;
 
-    return {
-      ...product,
-      reviews: productReviews,
-      ratingsQuantity,
-      averageRating: Number(averageRating.toFixed(1)),
-    };
-  });
+      const averageRating =
+        ratingsQuantity > 0
+          ? productReviews.reduce((sum, review) => sum + review.rating, 0) /
+            ratingsQuantity
+          : 0;
+
+      return {
+        ...product,
+        reviews: productReviews,
+        ratingsQuantity,
+        averageRating: Number(averageRating.toFixed(1)),
+      };
+    })
+    .filter(Boolean);
 
   // Sort by average rating
   if (req.query.sort === 'averageRating') {
