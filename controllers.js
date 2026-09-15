@@ -64,30 +64,36 @@ export const getProducts = catchAsync(async (req, res, next) => {
   let products = await features.query.lean();
 
   // Safely fallback to an empty array if getAllReviews fails
-  const reviews = await getAllReviews();
+  const reviews = (await getAllReviews()) || [];
 
-  let productsWithReviews = products.map((product) => {
-    const productId = product._id.toString();
+  let productsWithReviews = products
+    .map((product) => {
+      const productId = product._id.toString();
 
-    const productReviews = reviews.filter(
-      (review) => review.product && review.product.toString() === productId,
-    );
+      const productReviews = reviews.filter(
+        (review) =>
+          review && review.product && review.product.toString() === productId,
+      );
 
-    const ratingsQuantity = productReviews.length;
+      // If product has no reviews, ignore it
+      if (productReviews.length === 0) return null;
 
-    const averageRating =
-      ratingsQuantity > 0
-        ? productReviews.reduce((sum, review) => sum + review.rating, 0) /
-          ratingsQuantity
-        : 0;
+      const ratingsQuantity = productReviews.length;
 
-    return {
-      ...product,
-      reviews: productReviews,
-      ratingsQuantity,
-      averageRating: Number(averageRating.toFixed(1)),
-    };
-  });
+      const averageRating =
+        ratingsQuantity > 0
+          ? productReviews.reduce((sum, review) => sum + review.rating, 0) /
+            ratingsQuantity
+          : 0;
+
+      return {
+        ...product,
+        reviews: productReviews,
+        ratingsQuantity,
+        averageRating: Number(averageRating.toFixed(1)),
+      };
+    })
+    .filter(Boolean); // Strips out the nulls (ignoring products without reviews)
 
   // Sort by average rating
   if (req.query.sort === 'averageRating') {
