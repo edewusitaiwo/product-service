@@ -485,7 +485,7 @@ export const getProductDashBoardStats = catchAsync(async (req, res, next) => {
         totalProducts: { $sum: 1 },
       },
     },
-  ]).lean();
+  ]);
 
   const products = await Product.find();
   const reviewMap = await getAllReviews();
