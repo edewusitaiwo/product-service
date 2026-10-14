@@ -37,6 +37,21 @@ const productSchema = new mongoose.Schema(
       type: String,
       required: [true, 'Product description is required'],
     },
+
+  
+    stock: {
+      type: Number,
+      required: [true, 'Product stock is required'],
+      min: [0, 'Stock cannot be negative'],
+      default: 0,
+    },
+
+    lowStockThreshold: {
+      type: Number,
+      min: [0, 'Low stock threshold cannot be negative'],
+      default: 3,
+    },
+  
   },
   {
     timestamps: true,

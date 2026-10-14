@@ -65,7 +65,7 @@ class APIFeatures {
 
   pagination() {
     const page = Number(this.queryString.page) || 1;
-    const limit = Number(this.queryString.limit) || 15;
+    const limit = Number(this.queryString.limit) || 20;
 
     const skip = (page - 1) * limit;
 

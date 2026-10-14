@@ -11,6 +11,8 @@ import {
   getRelatedProducts,
   getAdminAllProducts,
   getCategories,
+  decreaseStock,
+  increaseStock,
 } from './controllers.js';
 import upload from './multer/multer.js';
 
@@ -23,6 +25,10 @@ router
 
 router.route('/admin/all-products').get(protect, getAdminAllProducts);
 
+router.route('/:id/increase-stock').patch(protect, increaseStock);
+
+router.route('/:id/decrease-stock').patch(protect, decreaseStock);
+
 router.route('/admin/categories').get(protect, getCategories);
 
 router.route('/admin/dashboard').get(protect, getProductDashBoardStats);
@@ -32,7 +38,7 @@ router.route('/:id/related').get(getRelatedProducts);
 router
   .route('/:id')
   .get(getProduct)
-  .patch(upload.array('images', 10), updateProduct)
+  .patch(protect, upload.array('images', 10), updateProduct)
   .delete(protect, deleteProduct);
 
 export default router;
